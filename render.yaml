@@ -3,7 +3,7 @@ services:
     name: debt-app
     env: node
     buildCommand: "npm install"
-    startCommand: "node app.js"
+    startCommand: "node server.js"
     plan: free
     envVars:
       - key: MONGO_URI
