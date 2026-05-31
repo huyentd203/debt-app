@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: debt-app
+    env: node
+    buildCommand: "npm install"
+    startCommand: "node app.js"
+    plan: free
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: PORT
+        value: 3000
